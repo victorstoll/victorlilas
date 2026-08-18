@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conscientização - Fim da Violência</title>
+    
+    <!-- Conectando o arquivo CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Não se Cale: Pelo Fim da Violência Contra a Mulher</h1>
+        
+        <!-- Controles de Acessibilidade -->
+        <div class="acessibilidade">
+            <button class="btn-acessibilidade" onclick="alternarTema()">🌓 Tema Claro/Escuro</button>
+            <button class="btn-acessibilidade" onclick="mudarTamanhoFonte(2)">A+ Aumentar Letra</button>
+            <button class="btn-acessibilidade" onclick="mudarTamanhoFonte(-2)">A- Diminuir Letra</button>
+        </div>
+    </header>
+
+    <main>
+        <!-- DIV 1 (Imagem alterada para o seu arquivo local) -->
+        <div class="card">
+            <img src="mulher-de-tiro-medio-a-trabalhar-num-portatil_23-2149410546.avif" alt="Mulher trabalhando no notebook">
+            <div class="card-conteudo">
+                <h2>Reconheça as Formas de Violência</h2>
+                <p>A violência vai muito além da agressão física. A Lei Maria da Penha (Lei nº 11.340/2006) reconhece cinco tipos de violência doméstica e familiar contra a mulher:</p>
+                <ul>
+                    <li><span class="destaque">Física:</span> Qualquer conduta que ofenda a integridade ou saúde corporal.</li>
+                    <li><span class="destaque">Psicológica:</span> Isolamento, chantagem, ridicularização e controle.</li>
+                    <li><span class="destaque">Moral:</span> Calúnia, difamação ou injúria.</li>
+                    <li><span class="destaque">Sexual:</span> Forçar presenciar, manter ou participar de relação sexual não desejada.</li>
+                    <li><span class="destaque">Patrimonial:</span> Retenção de dinheiro, destruição de documentos ou bens.</li>
+                </ul>
+                <!-- Link interativo (Tag A) -->
+                <a href="#" class="info-link" onclick="mostrarMais(event, 'extra-1')">➕ Clique aqui para ver mais detalhes</a>
+                <p id="extra-1" class="texto-extra">A violência psicológica e patrimonial costumam ser os primeiros passos invisíveis antes de agressões mais graves acontecerem. Fique atenta aos sinais sutis de controle no relacionamento.</p>
+            </div>
+        </div>
+
+        <!-- DIV 2 -->
+        <div class="card">
+            <img src="photo-1689799514696-b16af9b53753.avif" alt="Mulher olhando de forma confiante">
+            <div class="card-conteudo">
+                <h2>A Importância da Rede de Apoio</h2>
+                <p>Muitas vítimas sentem vergonha, medo ou dependência (financeira/emocional), o que dificulta a quebra do ciclo da violência. O silêncio protege apenas o agressor.</p>
+                <p>Ter amigos, familiares e vizinhos que escutam sem julgar é fundamental. O velho ditado mudou: <span class="destaque">"Em briga de marido e mulher, a gente salva a mulher!"</span> Acolher e orientar salva vidas.</p>
+                <!-- Link interativo (Tag A) -->
+                <a href="#" class="info-link" onclick="mostrarMais(event, 'extra-2')">➕ Clique aqui para ver mais detalhes</a>
+                <p id="extra-2" class="texto-extra">Se uma amiga se afastar de você ou mudar drasticamente o comportamento, não desista dela. Muitas vezes ela quer falar, mas não sabe como pedir socorro.</p>
+            </div>
+        </div>
+
+        <!-- DIV 3 -->
+        <div class="card">
+            <img src="images.png" alt="Mão segurando um celular para ligar para emergência">
+            <div class="card-conteudo">
+                <h2>Onde e Como Denunciar</h2>
+                <p>Você não está sozinha! Existem canais de proteção gratuitos, sigilosos e que funcionam 24 horas por dia.</p>
+                <ul>
+                    <li><span class="destaque">Ligue 180:</span> Central de Atendimento à Mulher (orientação e denúncia anônima).</li>
+                    <li><span class="destaque">Ligue 190:</span> Polícia Militar (para emergências e situações de risco imediato).</li>
+                    <li><span class="destaque">Delegacia da Mulher (DEAM):</span> Unidades especializadas no atendimento humanizado.</li>
+                </ul>
+                <p>A informação e a denúncia são as melhores ferramentas para transformar essa realidade.</p>
+                <!-- Link interativo (Tag A) -->
+                <a href="#" class="info-link" onclick="mostrarMais(event, 'extra-3')">➕ Clique aqui para ver mais detalhes</a>
+                <p id="extra-3" class="texto-extra">As denúncias feitas pelo Ligue 180 são sigilosas e os dados da pessoa que denuncia são preservados. Você também pode baixar o aplicativo Direitos Humanos Brasil para denúncias online.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Conectando o arquivo JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
